@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- Example 05: CSS controls how the page looks. The styles live in 05-styles.css. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Notices</title>
+    <!-- link connects this page to an external stylesheet -->
+    <link rel="stylesheet" href="05-styles.css">
+</head>
+<body>
+    <header>
+        <h1>CampusBite notices</h1>
+    </header>
+    <main>
+        <!-- class="notice" is used twice: one class can style many elements -->
+        <section class="notice">
+            <h2>Breakfast</h2>
+            <p>Idli and dosa are ready.</p>
+            <!-- id="deadline" is used once: an id styles one specific element -->
+            <p id="deadline">Breakfast ends at 11 AM.</p>
+        </section>
+
+        <section class="notice">
+            <h2>Lunch</h2>
+            <p>Veg meals from 12 PM.</p>
+            <a href="04-forms.html">Go to the order form</a>
+        </section>
+
+        <!-- The box model: open DevTools (F12), select this box and look at the coloured layers -->
+        <div class="box-demo">I am a box. Content, padding, border, margin.</div>
+    </main>
+</body>
+</html>

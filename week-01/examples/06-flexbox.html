@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Example 06: Flexbox lines items up in ONE direction (a row or a column) -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Flexbox</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+
+        /* The header is a flex container: its children sit side by side */
+        .topbar {
+            display: flex;
+            justify-content: space-between; /* push items to the two ends (main axis) */
+            align-items: center;            /* centre them vertically (cross axis) */
+            flex-wrap: wrap;                /* allow items to move to the next line on small screens */
+            gap: 12px;
+            background-color: #e0eeeb;
+            padding: 16px;
+        }
+
+        /* The nav is ALSO a flex container, for its links */
+        nav {
+            display: flex;
+            gap: 16px;
+        }
+
+        /* Meal cards in a row that wraps when there is no space */
+        .meals {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .meal {
+            border: 1px solid #aaa;
+            padding: 16px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <h1>CampusBite</h1>
+        <nav>
+            <a href="01-html-structure.html">Home</a>
+            <a href="03-tables.html">Menu</a>
+            <a href="04-forms.html">Order</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Choose your meal</h2>
+        <div class="meals">
+            <section class="meal"><h3>Idli</h3><p>Rs. 35</p></section>
+            <section class="meal"><h3>Masala Dosa</h3><p>Rs. 55</p></section>
+            <section class="meal"><h3>Upma</h3><p>Rs. 40</p></section>
+        </div>
+        <p>Try it: change justify-content to center, then flex-start. Narrow the browser window.</p>
+    </main>
+</body>
+</html>

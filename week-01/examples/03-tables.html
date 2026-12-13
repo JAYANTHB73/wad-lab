@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- Example 03: tables are for data with rows and columns, like a price list -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Price list</title>
+    <!-- Borders make the rows and columns visible. CSS is explained in Example 05. -->
+    <style>
+        table { border-collapse: collapse; }
+        th, td { border: 1px solid #888; padding: 8px 12px; text-align: left; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Price list</h1>
+        <table>
+            <!-- caption = the title of the table -->
+            <caption>CampusBite menu</caption>
+            <!-- thead = heading row; th = heading cell; scope="col" says it heads a column -->
+            <thead>
+                <tr>
+                    <th scope="col">Item</th>
+                    <th scope="col">Meal</th>
+                    <th scope="col">Price (Rs.)</th>
+                </tr>
+            </thead>
+            <!-- tbody = the data rows; tr = one row; td = one data cell -->
+            <tbody>
+                <tr><td>Idli</td><td>Breakfast</td><td>35</td></tr>
+                <tr><td>Masala Dosa</td><td>Breakfast</td><td>55</td></tr>
+                <tr><td>Upma</td><td>Breakfast</td><td>40</td></tr>
+                <tr><td>Veg Meals</td><td>Lunch</td><td>85</td></tr>
+                <tr><td>Veg Biryani</td><td>Lunch</td><td>90</td></tr>
+                <tr><td>Curd Rice</td><td>Lunch</td><td>50</td></tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>

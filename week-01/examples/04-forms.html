@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- Example 04: forms collect input from the user -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Order form</title>
+</head>
+<body>
+    <main>
+        <h1>Order form</h1>
+        <p>Practice form. Use made-up details. Nothing is sent anywhere.</p>
+
+        <!-- action = where the data goes; method="get" puts it in the address bar so you can SEE it -->
+        <form action="04-forms.html" method="get">
+
+            <!-- A label's "for" must match its input's "id". Clicking the label then focuses the input. -->
+            <!-- "name" is the key used when the form is submitted. Look at the address bar after you submit. -->
+            <p>
+                <label for="name">Your name</label><br>
+                <input type="text" id="name" name="name" required>
+            </p>
+
+            <!-- type="email" makes the browser check for an @ -->
+            <p>
+                <label for="email">College email</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <!-- select = drop-down list. The first option has an empty value, so "required" forces a real choice. -->
+            <p>
+                <label for="meal">Meal</label><br>
+                <select id="meal" name="meal" required>
+                    <option value="">Choose a meal</option>
+                    <option>Idli</option>
+                    <option>Masala Dosa</option>
+                    <option>Upma</option>
+                </select>
+            </p>
+
+            <!-- type="number" with min and max limits the allowed values -->
+            <p>
+                <label for="qty">Quantity (1 to 3)</label><br>
+                <input type="number" id="qty" name="qty" min="1" max="3" value="1" required>
+            </p>
+
+            <!-- type="date" shows a calendar picker -->
+            <p>
+                <label for="day">Pickup day</label><br>
+                <input type="date" id="day" name="day" required>
+            </p>
+
+            <!-- Radio buttons with the SAME name: only one can be selected -->
+            <fieldset>
+                <legend>Pickup time</legend>
+                <input type="radio" id="morning" name="pickup" value="morning" required>
+                <label for="morning">Morning</label>
+                <input type="radio" id="afternoon" name="pickup" value="afternoon">
+                <label for="afternoon">Afternoon</label>
+            </fieldset>
+
+            <!-- textarea = several lines of text; maxlength limits the characters -->
+            <p>
+                <label for="note">Special request (optional)</label><br>
+                <textarea id="note" name="note" rows="3" maxlength="100"></textarea>
+            </p>
+
+            <!-- A checkbox is either ticked or not -->
+            <p>
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I will collect my food on time.</label>
+            </p>
+
+            <button type="submit">Place order</button>
+            <button type="reset">Clear</button>
+        </form>
+    </main>
+</body>
+</html>

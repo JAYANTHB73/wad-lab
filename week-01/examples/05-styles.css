@@ -1,0 +1,43 @@
+/* A CSS rule = selector { property: value; } */
+
+/* Element selector: styles every <body> (there is only one) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f3;
+    color: #24343a;
+    margin: 20px;
+}
+
+/* Element selector: every <h1> */
+h1 {
+    color: #175b54;
+}
+
+/* Class selector (starts with a dot): every element with class="notice" */
+.notice {
+    background-color: white;
+    border: 1px solid #a6b9b6;
+    padding: 18px;          /* space INSIDE the border */
+    margin-bottom: 16px;    /* space OUTSIDE the border */
+    max-width: 650px;
+}
+
+/* ID selector (starts with #): the one element with id="deadline" */
+#deadline {
+    color: #983c20;
+    font-weight: bold;
+}
+
+/* Pseudo-class: only when the mouse is over a link */
+a:hover {
+    color: #983c20;
+}
+
+/* The box model: content -> padding -> border -> margin */
+.box-demo {
+    width: 260px;
+    padding: 20px;                /* try 40px */
+    border: 4px solid #175b54;    /* try 10px */
+    margin: 30px;                 /* try 0 */
+    background-color: #e0eee8;
+}

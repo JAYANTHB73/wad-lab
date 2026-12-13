@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Example 02: links take you somewhere; images show something -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Links and images</title>
+    <!-- One small style rule so the image never becomes wider than the screen -->
+    <style>
+        img { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CampusBite</h1>
+        <!-- nav groups the main links of a site -->
+        <nav>
+            <!-- Relative links: the file is in the SAME folder -->
+            <a href="01-html-structure.html">Home</a> |
+            <a href="03-tables.html">Prices</a> |
+            <a href="04-forms.html">Order</a> |
+            <!-- Fragment link: jumps to the element with id="timings" on this page -->
+            <a href="#timings">Timings</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- figure + figcaption = an image with its caption -->
+        <figure>
+            <!-- alt describes the image for screen readers and when the image fails to load -->
+            <img src="canteen.svg" alt="A plate of food with a fork and a spoon" width="320">
+            <figcaption>Fresh food between classes.</figcaption>
+        </figure>
+
+        <!-- External link: a full web address. target="_blank" opens a new tab. -->
+        <p>Learn more about HTML on
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN Web Docs</a>.
+        </p>
+
+        <section id="timings">
+            <h2>Timings</h2>
+            <p>Breakfast 8 AM to 11 AM. Lunch 12 PM to 3 PM.</p>
+        </section>
+    </main>
+</body>
+</html>

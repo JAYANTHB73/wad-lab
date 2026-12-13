@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- Example 07: Grid places items in rows AND columns. Media queries change the layout by screen width. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Without this viewport line, phones zoom out and media queries do not work properly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Grid menu</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+
+        /* Desktop: three equal columns. 1fr = one share of the free space. */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 16px;
+        }
+        .menu-card {
+            padding: 16px;
+            border: 1px solid #a6b9b6;
+            background-color: #f1f5f4;
+        }
+
+        /* Tablet: when the screen is 900px wide or less, use two columns */
+        @media (max-width: 900px) {
+            .menu-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        /* Phone: 600px or less, one column */
+        @media (max-width: 600px) {
+            .menu-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Today's menu</h1>
+        <p>Resize the browser, or press F12 and use the phone icon (device toolbar).</p>
+        <div class="menu-grid">
+            <article class="menu-card"><h2>Idli</h2><p>Breakfast</p><p>Rs. 35</p></article>
+            <article class="menu-card"><h2>Masala Dosa</h2><p>Breakfast</p><p>Rs. 55</p></article>
+            <article class="menu-card"><h2>Upma</h2><p>Breakfast</p><p>Rs. 40</p></article>
+            <article class="menu-card"><h2>Veg Meals</h2><p>Lunch</p><p>Rs. 85</p></article>
+            <article class="menu-card"><h2>Veg Biryani</h2><p>Lunch</p><p>Rs. 90</p></article>
+            <article class="menu-card"><h2>Curd Rice</h2><p>Lunch</p><p>Rs. 50</p></article>
+        </div>
+    </main>
+</body>
+</html>
