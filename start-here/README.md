@@ -12,6 +12,7 @@ Read these four documents **in order** before your first lab. Allow about one an
 Also here: [CampusBite facts](campusbite-facts.md), the menu, prices and rules used in every class example.
 
 ---
+my name is jayanth
 
 ## The essentials on one page
 
